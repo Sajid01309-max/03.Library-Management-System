@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Library Management System",
+  "description": "A responsive library management application for tracking books, students, and 14-day book loans using LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
